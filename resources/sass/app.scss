@@ -1,0 +1,181 @@
+// Fonts
+@import url('https://fonts.bunny.net/css?family=Nunito');
+
+// Variables
+@import 'variables';
+
+// Bootstrap
+@import 'bootstrap/scss/bootstrap';
+
+html, body{
+    height: 100%;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+}
+
+.upperHeader{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    height: 7rem;
+    width: 100%;
+    padding: 30px;
+
+    background-color: #f5e6d8;
+    border-bottom: solid black;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+}
+
+a:hover{
+    color: grey;
+}
+
+.logo{
+    display: flex;
+    justify-content: space-between;
+
+    width: 21rem;
+}
+
+.upperHeader img{
+    height: 5rem;
+    width: 5rem;
+    padding-bottom: 5px;
+}
+
+.logo h1{
+    padding-top: 20px;
+}
+
+.auth a{
+    margin: 10px;
+}
+
+.auth{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.auth button{
+    background: none;
+    border: none;
+    font-size: 18px;
+}
+
+.auth button:hover{
+    color: grey;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0;
+    padding-left: 5px;
+    padding-right: 5px;
+}
+
+nav ul{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #e9ecef;
+
+    list-style-type: none;
+}
+
+nav li{
+    width: 5rem;
+}
+
+input[type="search"]{
+    height: 2rem;
+    width: 16rem;
+    margin-bottom: 12px;
+
+    border-top: none;
+    background-color:#e9ecef;
+}
+
+.searchBar button{
+    height: 2rem;
+    margin-bottom:13px;
+
+    border-top: none;
+}
+
+main{
+    padding: 30px;
+
+    text-align: center;
+    align-content: center;
+}
+
+main a{
+    margin-left: 7px;
+    margin-right: 7px;
+}
+
+.recipe{
+    transition-duration: 0.5s;
+}
+
+.recipe:hover{
+    scale: 1.02;
+}
+
+.recipeDetails{
+    padding: 5px;
+
+    border: solid black;
+    background-color: #f5e6d8;
+}
+
+.formInput{
+    display: flex;
+    flex-wrap: wrap;
+
+    margin: 5px;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    gap: 5px;
+}
+
+.addForm{
+    border: solid black;
+    background-color: #f5e6d8;
+    padding: 20px;
+    text-align: center;
+}
+
+.textArea{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    margin: 5px;
+}
+
+
+footer{
+    position: fixed;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    
+    width: 100%;
+
+    text-align: center;
+}
